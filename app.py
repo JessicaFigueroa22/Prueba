@@ -8,6 +8,8 @@ inventario = {
     "camisa": {"precio": 50000, "descuento": 10},
     "pantalon": {"precio": 80000, "descuento": 0},
     "zapatos": {"precio": 120000, "descuento": 20},
+    "chaqueta": {"precio": 45000, "descuento": 15},
+    "blusa": {"precio": 15000, "descuento": 35},
 }
 
 def consultar_producto(nombre_producto):
